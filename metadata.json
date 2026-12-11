@@ -1,0 +1,6 @@
+{
+  "name": "ClearBrief",
+  "description": "Turn messy project requests into confirmed facts, unclear gaps, missing details, and a prioritized action checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
